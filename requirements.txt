@@ -1,0 +1,7 @@
+ZEMO
+matplotlib
+numpy
+pandas
+pillow
+scikit-learn
+tqdm
